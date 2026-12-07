@@ -5,10 +5,10 @@ export function Header() {
   return (
     <div className="header">
       <div className="left-section">
-        <link to="/" className="header-link">
+        <Link to="/" className="header-link">
           <img className="logo" src="images/logo-white.png" />
           <img className="mobile-logo" src="images/mobile-logo-white.png" />
-        </link>
+        </Link>
       </div>
 
       <div className="middle-section">
@@ -20,15 +20,15 @@ export function Header() {
       </div>
 
       <div className="right-section">
-        <link className="orders-link header-link" to="/orders">
+        <Link className="orders-link header-link" to="/orders">
           <span className="orders-text">Orders</span>
-        </link>
+        </Link>
 
-        <link className="cart-link header-link" to="/checkout">
+        <Link className="cart-link header-link" to="/checkout">
           <img className="cart-icon" src="images/icons/cart-icon.png" />
           <div className="cart-quantity">3</div>
           <div className="cart-text">Cart</div>
-        </link>
+        </Link>
       </div>
     </div>
   );
