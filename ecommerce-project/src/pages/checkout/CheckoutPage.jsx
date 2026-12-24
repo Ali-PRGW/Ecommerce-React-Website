@@ -48,7 +48,7 @@ export function CheckoutPage({ cart, loadCart }) {
             loadCart={loadCart}
           />
 
-          <PaymentSummary paymentSummary={paymentSummary} loadCart={loadCart} />
+          <PaymentSummary loadCart={loadCart} paymentSummary={paymentSummary}  />
         </div>
       </div>
     </>
