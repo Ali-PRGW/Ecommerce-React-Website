@@ -80,7 +80,11 @@ export function Product({ product, loadCart }) {
         Added to cart
       </div>
 
-      <button className="add-to-cart-button button-primary" onClick={addToCart}>
+      <button
+        className="add-to-cart-button button-primary"
+        data-testid={"add-to-cart-button"}
+        onClick={addToCart}
+      >
         Add to Cart
       </button>
     </div>
