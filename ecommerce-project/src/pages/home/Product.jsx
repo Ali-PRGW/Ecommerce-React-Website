@@ -35,7 +35,7 @@ export function Product({ product, loadCart }) {
           data-testid="product-image"
           src={product.image}
         />
-      </div>
+      </div> 
 
       <div className="product-name limit-text-to-2-lines">{product.name}</div>
 
